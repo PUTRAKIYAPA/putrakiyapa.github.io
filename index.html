@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUTRA KIYAPA - Professional Developer</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            font-family: 'Segoe UI', sans-serif;
+            overflow-x: hidden;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+        }
+        .hero-3d {
+            transition: transform 0.3s ease;
+        }
+        .hero-3d:hover {
+            transform: translateY(-10px) rotateX(5deg) rotateY(5deg);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="p-6">
+        <div class="container mx-auto flex justify-between items-center glass px-8 py-4">
+            <h1 class="text-2xl font-bold text-blue-600">PUTRA KIYAPA</h1>
+            <div class="space-x-6 text-gray-700">
+                <a href="#" class="hover:text-blue-500 transition">Home</a>
+                <a href="#about" class="hover:text-blue-500 transition">About</a>
+                <a href="/privacy-policy" class="hover:text-blue-500 transition">Privacy Policy</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container mx-auto mt-20 px-6 flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2" data-aos="fade-right">
+            <h2 class="text-5xl font-extrabold text-gray-800 leading-tight">
+                Membangun Solusi Digital <span class="text-blue-600">Masa Depan.</span>
+            </h2>
+            <p class="mt-6 text-gray-600 text-lg">
+                Kami adalah pengembang aplikasi Android yang berdedikasi untuk menciptakan pengalaman pengguna yang inovatif, aman, dan berkualitas tinggi.
+            </p>
+            <div class="mt-8">
+                <a href="mailto:baegilruadi@gmail.com" class="bg-blue-600 text-white px-8 py-3 rounded-full shadow-lg hover:bg-blue-700 transition">Hubungi Kami</a>
+            </div>
+        </div>
+        <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center" data-aos="zoom-in">
+            <div class="w-64 h-64 bg-blue-500 rounded-full hero-3d flex items-center justify-center shadow-2xl">
+                 <span class="text-white text-8xl font-bold">PK</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="container mx-auto mt-32 px-6">
+        <div class="glass p-12 text-center" data-aos="fade-up">
+            <h3 class="text-3xl font-bold text-gray-800">Company Profile</h3>
+            <p class="mt-6 text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                <strong>PUTRA KIYAPA</strong> adalah studio pengembangan aplikasi independen. Fokus utama kami adalah membangun aplikasi yang membantu mempermudah kehidupan sehari-hari dengan integrasi teknologi terbaru dan monetisasi yang ramah bagi pengguna.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                <div class="p-6">
+                    <div class="text-blue-600 text-4xl mb-4">🚀</div>
+                    <h4 class="font-bold text-lg">Inovatif</h4>
+                    <p class="text-sm text-gray-500">Selalu menggunakan teknologi terbaru.</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-blue-600 text-4xl mb-4">🛡️</div>
+                    <h4 class="font-bold text-lg">Aman</h4>
+                    <p class="text-sm text-gray-500">Privasi data pengguna adalah prioritas.</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-blue-600 text-4xl mb-4">💎</div>
+                    <h4 class="font-bold text-lg">Kualitas</h4>
+                    <p class="text-sm text-gray-500">Desain bersih dan performa kencang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mt-32 pb-12 text-center text-gray-500 border-t border-gray-200 pt-8">
+        <p>&copy; 2026 PUTRA KIYAPA. All rights reserved.</p>
+        <p class="text-sm mt-2">Contact: baegilruadi@gmail.com</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
